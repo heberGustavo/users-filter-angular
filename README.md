@@ -19,7 +19,6 @@ Obs:
 ## :round_pushpin: Infra
 <img width="295" height="763" alt="image" src="https://github.com/user-attachments/assets/dc371a82-22ed-4b32-9b04-392a677db3bf" />
 
-
 ## :wrench: Como usar
 
 Clone that application using [Git](https://git-scm.com) and follow the next steps:
@@ -33,6 +32,9 @@ Clone that application using [Git](https://git-scm.com) and follow the next step
 $ ng serve
 
 ```
+
+<p><b>Original Path</b>: heberGustavo/Courses/Angular/Angular-Guia-Definitivo-das-Principais-Funcionalidades/Fundamentos-do-Angular/users-filter-project</p>
+<p><b>Link</b>: [heberGustavo/Courses/Angular/Angular-Guia-Definitivo-das-Principais-Funcionalidades/Fundamentos-do-Angular/users-filter-project](https://github.com/heberGustavo/Courses/edit/main/Angular/Angular-Guia-Definitivo-das-Principais-Funcionalidades/Fundamentos-do-Angular/users-filter-project/README.md)</p>
 
 ## Autor
 
